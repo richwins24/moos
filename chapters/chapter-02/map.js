@@ -3,7 +3,7 @@ window.ADVENTURE_CHAPTERS["chapter-02"] = {
   "id": "chapter-02",
   "chapterNumber": 2,
   "title": "霧湖回聲",
-  "biome": "沉霧湖畔",
+  "biome": "沉霧湖畔", 
   "bossName": "沉鐘守衛",
   "sigilName": "湖畔回聲印",
   "objective": "喚醒三座湖畔神龕，平息沉鐘守衛的回聲",
