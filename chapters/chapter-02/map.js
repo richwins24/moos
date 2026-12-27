@@ -14,7 +14,7 @@ window.ADVENTURE_CHAPTERS["chapter-02"] = {
     "depth": 116
   },
   "spawn": {
-    "x": -50,
+    "x": -50, 
     "z": 0
   },
   "portal": {
